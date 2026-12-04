@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELA DRIFT — Deep-Space Prospecting</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand">VELA&nbsp;DRIFT <span class="sub">· the Vela Reach ·</span></div>
+    <div class="stat"><span class="label">CREDITS</span><span class="value" id="hud-credits">0 cr</span></div>
+    <div class="stat"><span class="label">ORE HOLD</span><span class="value" id="hud-ore">0 / 40</span></div>
+    <div class="stat bar"><span class="label">FUEL</span><div class="meter"><div id="hud-fuel" class="fill fuel"></div></div><span class="value" id="hud-fuel-num">100</span></div>
+    <div class="stat bar"><span class="label">HULL</span><div class="meter"><div id="hud-hull" class="fill hull"></div></div><span class="value" id="hud-hull-num">100</span></div>
+    <div class="stat"><span class="label">ATLAS</span><span class="value" id="hud-atlas">0 / 6</span></div>
+    <div id="objective">Survey the six worlds of the Vela Reach.</div>
+  </header>
+  <div id="stage">
+    <canvas id="game"></canvas>
+    <aside id="log-panel">
+      <h2>SHIP'S LOG</h2>
+      <ul id="log"></ul>
+    </aside>
+    <div id="toast"></div>
+    <div id="overlay" class="hidden"></div>
+  </div>
+  <footer id="help">
+    <span><b>WASD / ←↑→↓</b> thrust</span>
+    <span><b>Click</b> set course</span>
+    <span><b>E</b> survey / mine / dock</span>
+    <span><b>Space</b> deep scan (5 fuel)</span>
+    <span><b>P</b> pause</span>
+    <span><b>M</b> sound</span>
+  </footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
