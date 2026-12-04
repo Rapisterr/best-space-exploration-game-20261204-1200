@@ -1,3 +1,14 @@
+// VELA DRIFT — entrypoint for the deep-space prospecting game.
+// This file is the handoff between the repo and the grader: it takes
+// the finished game in game/ and the screenshots in screenshots/ and
+// lays them out under the output directory exactly as they are, then
+// writes dossier.json, the summary the judge reads, by calling
+// buildDossier from the vendored make.fun library.
+// Nothing here is random and nothing depends on the clock, so two runs
+// over the same tree produce byte-identical output; the caps below are
+// the scorer's own limits, and any refusal is printed in full on
+// stderr so a local run shows it before anything is submitted.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
